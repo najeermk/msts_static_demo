@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MSTS International Group - Demo Website</title>
+  <style>
+    :root{--orange:#f36b21;--dark:#151520;--muted:#666;--bg:#fff7f2;--line:#eee}
+    *{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#171717;background:#fff;line-height:1.5}
+    a{text-decoration:none;color:inherit}.container{width:min(1120px,92%);margin:auto}.btn{display:inline-block;background:var(--orange);color:white;padding:14px 24px;border-radius:999px;font-weight:700}.btn.secondary{background:#fff;color:var(--dark);border:1px solid #ddd}
+    header{position:sticky;top:0;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}.nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0}.brand{display:flex;align-items:center;gap:12px;font-weight:900;font-size:26px}.brand span{display:block;font-size:11px;letter-spacing:2px;color:#777;font-weight:700}.logo{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--orange),#ffd7bf);display:grid;place-items:center;color:#fff;font-weight:900}.links{display:flex;gap:26px;font-weight:700;color:#444}
+    .hero{background:linear-gradient(120deg,#151520 0%,#252536 60%,#f36b21 160%);color:#fff;padding:76px 0}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}.badge{display:inline-block;padding:8px 14px;border-radius:999px;background:rgba(243,107,33,.18);color:#ffd7bf;font-weight:700;margin-bottom:18px}.hero h1{font-size:56px;line-height:1.05;margin:0 0 20px}.hero p{font-size:18px;color:#ddd;max-width:620px}.hero-card{background:#fff;border-radius:26px;padding:16px;box-shadow:0 22px 60px rgba(0,0,0,.28)}.hero-card img{width:100%;display:block;border-radius:18px}.stats{display:flex;gap:24px;margin-top:30px}.stat strong{font-size:34px;display:block}.stat small{color:#bbb}
+    section{padding:70px 0}.section-title{max-width:760px;margin-bottom:34px}.eyebrow{color:var(--orange);letter-spacing:2px;font-weight:900;text-transform:uppercase;font-size:13px}.section-title h2{font-size:40px;line-height:1.12;margin:8px 0 10px}.section-title p{color:var(--muted)}
+    .categories{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{border:1px solid var(--line);border-radius:22px;background:#fff;overflow:hidden;box-shadow:0 8px 24px rgba(20,20,30,.06)}.card img{width:100%;height:245px;object-fit:cover;border-bottom:1px solid var(--line)}.card-body{padding:22px}.card h3{margin:0 0 8px;font-size:22px}.card p{margin:0;color:var(--muted)}
+    .about{background:var(--bg)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}.panel{background:white;border-radius:26px;padding:34px;border:1px solid #ffe0cf}.panel h2{font-size:38px;margin:0 0 14px}.check{display:grid;gap:14px;margin-top:22px}.check div{padding:16px;border-radius:16px;background:#fff7f2;font-weight:700}
+    .products{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.product{padding:20px;border:1px solid var(--line);border-radius:18px}.code{font-size:12px;color:var(--orange);font-weight:900}.product h4{margin:8px 0 4px}.product p{margin:0;color:#777;font-size:14px}
+    .cta{background:var(--dark);color:#fff;text-align:center}.cta h2{font-size:42px;margin:0 0 16px}.cta p{color:#ccc;margin:0 auto 26px;max-width:700px}
+    footer{background:#0d0d13;color:#ddd;padding:40px 0}.foot{display:flex;justify-content:space-between;gap:30px}.foot strong{color:#fff;font-size:22px}.contact{display:grid;gap:8px;color:#bbb}
+    @media(max-width:850px){.links{display:none}.hero-grid,.about-grid{grid-template-columns:1fr}.hero h1{font-size:42px}.categories{grid-template-columns:1fr}.products{grid-template-columns:1fr 1fr}.foot{flex-direction:column}.stats{flex-wrap:wrap}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand"><div class="logo">M</div><div>MSTS<span>INTERNATIONAL GROUP</span></div></div>
+      <nav class="links"><a href="#products">Products</a><a href="#about">About</a><a href="#quote">Quote</a><a href="#contact">Contact</a></nav>
+      <a class="btn" href="#quote">Get Quote</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="badge">Export - Import | Network in 54 Countries</div>
+          <h1>Stainless Steel, Glass & Hardware Products for Global Buyers</h1>
+          <p>MSTS International Group supplies S.S. pipes, handrail fittings, glass fittings, shower fittings, PVD material and buffing material for builders, fabricators and distributors.</p>
+          <p><a class="btn" href="#products">View Products</a> <a class="btn secondary" href="#contact">Contact Sales</a></p>
+          <div class="stats"><div class="stat"><strong>54</strong><small>Countries</small></div><div class="stat"><strong>160+</strong><small>Product Codes</small></div><div class="stat"><strong>100%</strong><small>Quality Focus</small></div></div>
+        </div>
+        <div class="hero-card"><img src="assets/hero.jpg" alt="MSTS catalogue cover"></div>
+      </div>
+    </section>
+
+    <section id="products">
+      <div class="container">
+        <div class="section-title"><div class="eyebrow">Product Range</div><h2>Everything organized for quick buyer enquiry</h2><p>A client-friendly catalogue website where visitors can browse major categories and request pricing.</p></div>
+        <div class="categories">
+          <article class="card"><img src="assets/pipes.jpg" alt="S.S. pipes"><div class="card-body"><h3>S.S. Pipe All Size</h3><p>Stainless steel pipes, tubes, channels, strips and related sections.</p></div></article>
+          <article class="card"><img src="assets/handrail.jpg" alt="Handrail fittings"><div class="card-body"><h3>Handrail Fittings</h3><p>Elbows, saddles, brackets, caps, flanges and connectors.</p></div></article>
+          <article class="card"><img src="assets/glass.jpg" alt="Glass fittings"><div class="card-body"><h3>Glass & Square Fittings</h3><p>Glass holders, shower knobs, brackets, base plates and connectors.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container about-grid">
+        <div class="panel"><div class="eyebrow">About MSTS</div><h2>Professional export-import hardware supplier</h2><p>This demo presents MSTS as a clean, trustworthy and easy-to-contact B2B supplier. The design keeps the client catalogue visible while making the website simple for buyers.</p></div>
+        <div class="panel"><div class="eyebrow">Website Features</div><div class="check"><div>✓ Mobile-friendly static website</div><div>✓ Product categories from catalogue</div><div>✓ Quote and contact call-to-actions</div><div>✓ Fast loading, simple hosting</div></div></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-title"><div class="eyebrow">Popular Product Codes</div><h2>Sample product listing section</h2></div>
+        <div class="products">
+          <div class="product"><span class="code">MSTS-08</span><h4>Cafeteria Ball</h4><p>Handrail fitting</p></div>
+          <div class="product"><span class="code">MSTS-18</span><h4>90° Elbow</h4><p>Handrail fitting</p></div>
+          <div class="product"><span class="code">MSTS-55</span><h4>Wall Bracket</h4><p>Handrail fitting</p></div>
+          <div class="product"><span class="code">MSTS-92</span><h4>Glass Bracket</h4><p>Glass fitting</p></div>
+          <div class="product"><span class="code">MSTS-121</span><h4>U Channel</h4><p>Glass fitting</p></div>
+          <div class="product"><span class="code">MSTS-140</span><h4>PVD Material</h4><p>Buffing material</p></div>
+          <div class="product"><span class="code">MSTS-151</span><h4>Door Handle</h4><p>Shower fitting</p></div>
+          <div class="product"><span class="code">MSTS-158</span><h4>Steel Cutting</h4><p>Hardware material</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" id="quote">
+      <div class="container"><h2>Need bulk pricing or catalogue details?</h2><p>Send your required product code, quantity and destination. Our team will reply with availability and pricing.</p><a class="btn" href="mailto:sales@example.com">Request a Quote</a></div>
+    </section>
+  </main>
+
+  <footer id="contact"><div class="container foot"><div><strong>MSTS International Group</strong><p>Export - Import | Hardware Products</p></div><div class="contact"><span>Phone: +91 XXXXX XXXXX</span><span>Email: sales@example.com</span><span>Location: India</span></div></div></footer>
+</body>
+</html>
